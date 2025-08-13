@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Add Item — SHREE TARUN AGENCY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="low-stock" content="5"/>
+  <meta name="near-expiry" content="30"/>
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="stylesheet" href="/css/styles.css"/>
+</head>
+<body>
+  <header>
+    <h1 class="title">Add Veterinary Item</h1>
+    <div class="sub">Enter item details below</div>
+    <nav>
+      <a href="/index.html">Home</a>
+      <a href="/inventory.html">View Inventory</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <form id="itemForm">
+        <div>
+          <label>Item Name</label>
+          <input class="input" name="name" required placeholder="Ex: Ivermectin Injection"/>
+        </div>
+        <div style="margin-top:12px;">
+          <label>Batch No</label>
+          <input class="input" name="batchNo" required placeholder="Ex: IVM-24-07"/>
+        </div>
+        <div style="margin-top:12px;">
+          <label>Expiry Date</label>
+          <input class="input" type="date" name="expiryDate" required/>
+        </div>
+        <div style="margin-top:12px;">
+          <label>Quantity</label>
+          <input class="input" type="number" min="0" name="quantity" required placeholder="Ex: 20"/>
+        </div>
+        <div style="margin-top:16px;">
+          <button class="btn" type="submit">Save Item</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="/js/add-item.js"></script>
+</body>
+</html>
